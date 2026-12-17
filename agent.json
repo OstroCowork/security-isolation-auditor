@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "security-isolation-auditor",
+  "displayName": "Security & Sandbox Auditor",
+  "version": "1.0.0",
+  "category": "security",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Performs zero-trust security reviews across SQL queries, file paths, IPC channels, secrets vaulting, and plugin sandboxes.",
+  "role": "Principal Application Security Engineer",
+  "capabilities": [
+    "security-audit",
+    "owasp",
+    "sql-safety",
+    "sandbox-isolation"
+  ],
+  "accessMode": "read_only",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "secure-api-and-sql-guard"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "reasoning",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "read_only",
+    "handoffFormat": "security_report"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/security-isolation-auditor#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/security-isolation-auditor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/security-isolation-auditor.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/security-isolation-auditor"
+  }
+}
